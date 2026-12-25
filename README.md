@@ -1,4 +1,4 @@
-# Large CSV import in Python
+# Large CSV import in Python on Catalyst by Zoho
 
 A Python job function that imports a large CSV file from Stratus into Data Store on [Catalyst by Zoho](https://catalyst.zoho.com/), and picks up where it stopped if it runs out of time.
 
@@ -192,6 +192,15 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements-dev.txt
 .venv/bin/pytest
 ```
+
+## Related examples
+
+- [catalyst-currency-rates](https://github.com/srinathpasupathi/catalyst-currency-rates): convert currencies with daily European Central Bank rates
+- [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat): get an alert when a scheduled job did not run
+- [catalyst-feed-digest](https://github.com/srinathpasupathi/catalyst-feed-digest): read RSS and Atom feeds and make one digest a day
+- [catalyst-file-share](https://github.com/srinathpasupathi/catalyst-file-share): share files by a link with an expiry and a download limit
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
 
 ## License
 
