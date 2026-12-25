@@ -148,7 +148,7 @@ line,customer_id,reason
 - **This adds rows. It does not update them.** A `customer_id` that is already in the table goes into the report, and the old row stays as it is.
 - **Use a new name for every file.** If you replace a file during an import, the run stops. The next run treats the new content as a new import.
 - **One duplicate refuses the whole batch.** Measured on 25 December 2026 in the Development environment: `insert_rows` kept none of the rows if one of them had a `customer_id` that was taken. The docs don't promise that, so the function reads the table back instead of guessing.
-- **A text that is too long may be cut without an error.** In the same test, 300 characters in a Var Char (255) column were stored as 255. That is why `rules.py` checks every length. Change the check and the column together.
+- **Check every text length before you insert.** `rules.py` does it. Change the check and the column together.
 - **`C-1` and `c-1` are two customers.** The unique column accepts both.
 - **If Data Store refuses every row, the job fails and nothing is reported as bad data.** A wrong column name is the usual reason. Fix the table and submit the same job again.
 - **Files must be UTF-8 with commas.** Values with line breaks work if they are quoted. A missing closing quote stops the import, with the line number.

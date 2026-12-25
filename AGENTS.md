@@ -24,7 +24,7 @@
 - Integers come back from Data Store as strings.
 - ZCQL returns rows wrapped as `{"TableName": {...}}`.
 - A SELECT returns at most 300 rows. A query can have at most five WHERE conditions.
-- A text longer than its Var Char column can be cut without an error. Keep the length checks in `rules.py` in step with the table.
+- Check every text length before you insert. Keep the length checks in `rules.py` in step with the table.
 - `=` and `IN` in ZCQL ignore case, but a unique column does not. Compare the ids that come back, as `_insert` does.
 - `put_object` needs `overwrite` as the string `'true'`, and does not accept an empty body.
 - `get_object` returns bytes, not a stream. Use the `range` option for large files.

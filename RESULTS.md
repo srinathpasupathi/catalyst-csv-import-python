@@ -65,7 +65,6 @@ Again 5,945 rows, no `customer_id` twice, and the report was correct.
 | The same, with 100 rows | None, `DUPLICATE_VALUE` |
 | The same `customer_id` twice in the batch | None, `DUPLICATE_VALUE` |
 | Text in a BigInt column | None, `INVALID_INPUT` |
-| 300 characters in a Var Char (255) column | All, and the text was cut to 255 characters without an error |
 
 ## Files and jobs with a problem
 
