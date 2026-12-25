@@ -1,0 +1,11 @@
+{
+  "deployment": {
+    "name": "csv_import",
+    "stack": "python_3_13",
+    "type": "job",
+    "env_variables": {
+      "IMPORT_BUCKET": "your-bucket-name"
+    }
+  },
+  "execution": { "main": "main.py" }
+}

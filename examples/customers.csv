@@ -1,0 +1,6 @@
+customer_id,full_name,email,credit_limit
+C-1001,Asha Rao,asha@example.com,2500.00
+C-1002,"Lee, Morgan",morgan@example.com,100
+C-1003,Sam Okafor,not-an-email,50
+C-1001,Asha Again,asha2@example.com,10
+C-1004,Mina Park,mina@example.com,
