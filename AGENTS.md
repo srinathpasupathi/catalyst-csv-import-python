@@ -23,7 +23,7 @@
 - `get_remaining_execution_time_ms()` may return a string. Convert it with `int()`.
 - Integers come back from Data Store as strings.
 - ZCQL returns rows wrapped as `{"TableName": {...}}`.
-- A SELECT returns at most 300 rows. A query can have at most five WHERE conditions.
+- A SELECT returns at most 300 rows by default. A query can have at most five WHERE conditions by default.
 - Check every text length before you insert. Keep the length checks in `rules.py` in step with the table.
 - `=` and `IN` in ZCQL ignore case, but a unique column does not. Compare the ids that come back, as `_insert` does.
 - `put_object` needs `overwrite` as the string `'true'`, and does not accept an empty body.
@@ -38,3 +38,7 @@
 - Write the report part before saving the step, not after, and keep `run_id` in its name.
 - Save progress only by inserting a row with a new unique `step_key`. A conditional UPDATE is not a lock; use an insert into a unique column.
 - Never put unvalidated CSV text into a ZCQL string.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

@@ -25,7 +25,7 @@ CSV in Stratus --> job function csv_import --> Customers table
 3. After at most 2,000 rows it writes that part of the report, then saves the byte position as a new row in `CsvImportSteps`.
 4. With less than two minutes left, it submits the same job again and ends. The next run starts at the saved position.
 
-A job function has a [limit of 15 minutes](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/). An Advanced I/O function has [30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/functions/advanced-io/), which is why this is a job.
+A job function has a [limit of 15 minutes](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/) by default. An Advanced I/O function has [30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/functions/advanced-io/) by default, which is why this is a job.
 
 ### Why there are no duplicates
 
@@ -192,6 +192,10 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements-dev.txt
 .venv/bin/pytest
 ```
+
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
 
 ## Related examples
 
